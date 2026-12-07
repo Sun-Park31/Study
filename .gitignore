@@ -1,0 +1,32 @@
+# 🔐 키, 인증서, 비밀값 (실습 폴더 대비)
+*.key
+*.pem
+*.p12
+*.pfx
+*.csr
+id_rsa*
+id_ed25519*
+*.kubeconfig
+kubeconfig
+kubelet.conf
+admin.conf
+.env
+!.env.example
+
+# 실습 부산물
+*.log
+*.pcap
+*.pcapng
+.vagrant/
+
+# 작성 중인 글 (올리지 않을 메모)
+drafts/
+private/
+
+# OS, 에디터
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.swp
+*.tmp
