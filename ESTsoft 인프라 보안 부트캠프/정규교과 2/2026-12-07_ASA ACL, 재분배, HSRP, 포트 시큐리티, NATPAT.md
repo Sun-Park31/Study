@@ -19,7 +19,7 @@ ciscoasa# show conn                    ← 현재 맺어진 세션(상태 테이
 
 | 구분 | 라우터(IOS) | ASA |
 |---|---|---|
-| ACL 종류 | 번호 범위로 구분 (1~99 standard, 100~199 extended) | 번호도 **이름** 취급 → `extended` / `standard` 직접 적기 |
+| ACL 종류 | 번호 범위로 구분 (1-99 standard, 100-199 extended) | 번호도 **이름** 취급 → `extended` / `standard` 직접 적기 |
 | 대역 표기 | 와일드카드 `0.0.0.255` | 서브넷 마스크 `255.255.255.0` |
 | 적용 | 인터페이스 안에서 `ip access-group 100 in` | 전역에서 `access-group 100 in interface outside` |
 | 인터페이스 지정 | 물리 포트 | **nameif**(inside / outside / dmz) |
